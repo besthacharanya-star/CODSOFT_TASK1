@@ -4,43 +4,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Charanya | Calculator</title>
+    <title>Brew Haven | Coffee Shop</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="calculator">
-    <h2>Calculator</h2>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">☕ Brew Haven</h2>
 
-    <input type="text" id="display" readonly>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="buttons">
-        <button class="operator" onclick="clearDisplay()">AC</button>
-        <button class="operator" onclick="deleteLast()">DEL</button>
-        <button class="operator" onclick="appendValue('%')">%</button>
-        <button class="operator" onclick="appendValue('/')">÷</button>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">FRESH COFFEE • HAPPY MOMENTS</p>
+            <h1>Start Your Day With A Perfect Cup Of Coffee</h1>
+            <p>
+                Enjoy freshly brewed coffee, delicious treats,
+                and a cozy atmosphere at Brew Haven.
+            </p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
 
-        <button onclick="appendValue('7')">7</button>
-        <button onclick="appendValue('8')">8</button>
-        <button onclick="appendValue('9')">9</button>
-        <button class="operator" onclick="appendValue('*')">×</button>
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900"
+                alt="Freshly prepared coffee"
+            >
+        </div>
 
-        <button onclick="appendValue('4')">4</button>
-        <button onclick="appendValue('5')">5</button>
-        <button onclick="appendValue('6')">6</button>
-        <button class="operator" onclick="appendValue('-')">−</button>
+        <div class="about-content">
+            <p class="section-tag">OUR STORY</p>
+            <h2>More Than Just Coffee</h2>
+            <p>
+                Welcome to Brew Haven! We believe every cup of coffee
+                should bring happiness. Our coffee is freshly prepared
+                with care, using quality ingredients to make your day
+                special.
+            </p>
+            <a href="#contact" class="btn">Visit Us</a>
+        </div>
+    </section>
 
-        <button onclick="appendValue('1')">1</button>
-        <button onclick="appendValue('2')">2</button>
-        <button onclick="appendValue('3')">3</button>
-        <button class="operator" onclick="appendValue('+')">+</button>
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <p class="section-tag">OUR SPECIALS</p>
+        <h2>Popular Coffee Menu</h2>
 
-        <button onclick="appendValue('0')">0</button>
-        <button onclick="appendValue('.')">.</button>
-        <button class="equal" onclick="calculate()">=</button>
-    </div>
-</div>
+        <div class="menu-container">
 
-<script src="script.js"></script>
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                    alt="Cappuccino"
+                >
+                <h3>Cappuccino</h3>
+                <p>Rich espresso with creamy steamed milk.</p>
+                <span>₹120</span>
+            </div>
+
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600"
+                    alt="Cold Coffee"
+                >
+                <h3>Cold Coffee</h3>
+                <p>Refreshing chilled coffee for every mood.</p>
+                <span>₹150</span>
+            </div>
+
+            <div class="menu-card">
+                <img
+                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600"
+                    alt="Espresso"
+                >
+                <h3>Espresso</h3>
+                <p>Strong, smooth, and freshly brewed coffee.</p>
+                <span>₹100</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <p class="section-tag">COME SAY HELLO</p>
+        <h2>Visit Brew Haven</h2>
+        <p>Good coffee and good moments are waiting for you!</p>
+        <p class="contact-info">📍 Chennai, India</p>
+        <p class="contact-info">✉ hello@brewhaven.example</p>
+        <a href="#home" class="btn">Back To Top</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Brew Haven Coffee Shop | Designed with ❤️</p>
+    </footer>
+
 </body>
 </html>
